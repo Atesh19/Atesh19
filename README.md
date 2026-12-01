@@ -16,14 +16,14 @@
 I build native Android applications with Kotlin, focusing on clean code,
 solid architecture and steady, careful progress.
 
-### What I Do
+### Core Competencies
 
-- **Android development:** native apps in Kotlin and Java
-- **Modern UI:** Jetpack Compose and XML layouts with ViewBinding
-- **App fundamentals:** Activity lifecycle, navigation, data passing between screens
-- **Architecture:** clean architecture, design patterns, OOP principles
-- **Problem solving:** data structures and algorithms in Kotlin
-- **Go:** small tools and command-line utilities
+- **Android Development:** Building native Android applications in Kotlin and Java in line with platform guidelines and best practices.
+- **User Interface:** Implementing declarative UIs with Jetpack Compose and View-based layouts with XML and ViewBinding.
+- **Application Architecture:** Applying Clean Architecture, SOLID principles and proven design patterns to keep codebases maintainable and scalable.
+- **Android Framework:** Managing the Activity lifecycle, navigation, state and data transfer between components.
+- **Computer Science Fundamentals:** Object-oriented design, data structures and algorithms.
+- **Go:** Developing lightweight tools and command-line utilities.
 
 ### Tech Stack
 
