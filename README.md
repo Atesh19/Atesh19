@@ -1,8 +1,8 @@
 <div align="center">
 
-# 🧙‍♂️ Atesh19
+# `> speak friend and enter_`
 
-**Android Developer · Kotlin**
+**Atesh · Android Developer · Kotlin**
 
 > *"Even the very wise cannot see all ends."*
 > — Gandalf
